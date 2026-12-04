@@ -1,11 +1,17 @@
 # upstream-valhalla
 
-The learning archive and tutorial sandbox for [@th3fishmk](https://github.com/th3fishmk).
+> Swimming upstream through tutorials, docs, and endless CSS bugs to reach web dev Valhalla.
 
-## Purpose
+This organization is a dedicated sandbox for my web development learning journey, maintained on [th3fishmk's main GitHub profile](https://github.com/th3fishmk).
 
-This organization separates guided coursework from my original projects. Every repository here is built for practice, skill acquisition, or following structured curricula—primarily [The Odin Project](https://www.theodinproject.com/).
+To keep my primary account focused on original projects, everything here consists of guided coursework, practice exercises, and step-by-step builds. The vast majority of these repositories follow [The Odin Project web development curriculum](https://www.theodinproject.com/).
 
-* **Status:** Actively learning
-* **Focus:** Full-Stack Web Development
-* **Main Profile:** [github.com/th3fishmk](https://github.com/th3fishmk)
+## What's in here
+
+* **Foundations & Frontend:** HTML, CSS, JavaScript, and responsive design drills.
+* **Full-Stack Path:** Backend experiments, APIs, databases, and framework practice.
+* **Tutorial Sandbox:** Code-alongs and sandbox repos built while picking up new tools.
+
+---
+
+Looking for original builds? View [th3fishmk's original repositories on GitHub](https://github.com/th3fishmk).
