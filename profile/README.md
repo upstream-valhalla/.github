@@ -1,5 +1,11 @@
-# Web fishmk
+# upstream-valhalla
 
-This org is just a place to store my web-dev related LEARNING repos.
+The learning archive and tutorial sandbox for [@th3fishmk](https://github.com/th3fishmk).
 
-Practices, and anything that comes from a tutorial/curse/step by step guide, or anything that isn't my "original" idea.
+## Purpose
+
+This organization separates guided coursework from my original projects. Every repository here is built for practice, skill acquisition, or following structured curricula—primarily [The Odin Project](https://www.theodinproject.com/).
+
+* **Status:** Actively learning
+* **Focus:** Full-Stack Web Development
+* **Main Profile:** [github.com/th3fishmk](https://github.com/th3fishmk)
